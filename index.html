@@ -13,11 +13,35 @@
         document.documentElement.dataset.theme = savedTheme;
       }
     } catch {}
+    try {
+      if (sessionStorage.getItem("ezhou-treasure-auth-v1") === "1") {
+        document.documentElement.classList.add("is-authenticated");
+      }
+    } catch {}
   </script>
   <link rel="stylesheet" href="style.css">
   <script src="game.js" defer></script>
+  <script src="login.js" defer></script>
 </head>
 <body>
+  <div class="login-gate" id="login-gate" role="dialog" aria-modal="true" aria-labelledby="login-title">
+    <div class="login-card">
+      <div class="login-brand"><img src="zeiss-logo.png" alt="蔡司 ZEISS"></div>
+      <div class="login-kicker">FY27 · SHANGHAI EXHIBITION</div>
+      <h1 id="login-title">天工探物</h1>
+      <p class="login-subtitle">请输入访客口令以进入鄂州示范基地寻宝之旅</p>
+      <form id="login-form" novalidate>
+        <label for="login-user">用户名</label>
+        <input id="login-user" name="username" type="text" autocomplete="username" required placeholder="请输入用户名" spellcheck="false">
+        <label for="login-pass">密码</label>
+        <input id="login-pass" name="password" type="password" autocomplete="current-password" required placeholder="请输入密码">
+        <p id="login-error" class="login-error" role="alert"></p>
+        <button type="submit" class="login-submit" id="login-submit">进入寻宝 <span>↗</span></button>
+      </form>
+      <div class="login-foot">ZEISS EZHOU · AUTHORIZED ACCESS</div>
+    </div>
+  </div>
+
   <div class="page-shell">
     <div class="ambient ambient-one" aria-hidden="true"></div>
     <div class="ambient ambient-two" aria-hidden="true"></div>
