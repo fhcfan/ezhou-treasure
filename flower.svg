@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="petal" x1="0" y1="0" x2="0.8" y2="1">
+      <stop stop-color="#fff3fb"/>
+      <stop offset=".35" stop-color="#ffb5d6"/>
+      <stop offset=".75" stop-color="#ef639f"/>
+      <stop offset="1" stop-color="#b92d70"/>
+    </linearGradient>
+    <radialGradient id="center" cx=".35" cy=".25">
+      <stop stop-color="#fff6ae"/>
+      <stop offset=".6" stop-color="#ffce39"/>
+      <stop offset="1" stop-color="#d47a0a"/>
+    </radialGradient>
+    <ellipse id="petal-shape" cx="32" cy="17" rx="8.5" ry="15"/>
+  </defs>
+  <g transform="translate(0 3)" fill="#862052" opacity=".7">
+    <use href="#petal-shape"/>
+    <use href="#petal-shape" transform="rotate(72 32 32)"/>
+    <use href="#petal-shape" transform="rotate(144 32 32)"/>
+    <use href="#petal-shape" transform="rotate(216 32 32)"/>
+    <use href="#petal-shape" transform="rotate(288 32 32)"/>
+  </g>
+  <g fill="url(#petal)" stroke="#c14379" stroke-width=".8">
+    <use href="#petal-shape"/>
+    <use href="#petal-shape" transform="rotate(72 32 32)"/>
+    <use href="#petal-shape" transform="rotate(144 32 32)"/>
+    <use href="#petal-shape" transform="rotate(216 32 32)"/>
+    <use href="#petal-shape" transform="rotate(288 32 32)"/>
+  </g>
+  <circle cx="32" cy="32" r="7" fill="url(#center)" stroke="#be6907" stroke-width="1"/>
+  <circle cx="30" cy="29" r="2" fill="#fff8d4" opacity=".8"/>
+  <path d="M29 9c-2 2-3 5-3 8" fill="none" stroke="#fff9ff" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+</svg>
