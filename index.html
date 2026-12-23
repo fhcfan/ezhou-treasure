@@ -1,14 +1,14 @@
 <!doctype html>
-<html lang="zh-CN" data-theme="dark">
+<html lang="zh-CN" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#060d1f" id="theme-color-meta">
+  <meta name="theme-color" content="#edf3fb" id="theme-color-meta">
   <title>天工探物 · 鄂州寻宝之旅</title>
   <link rel="icon" type="image/png" href="zeiss-logo.png">
   <script>
     try {
-      const savedTheme = localStorage.getItem("ezhou-treasure-theme-v1");
+      const savedTheme = localStorage.getItem("ezhou-treasure-theme-v2");
       if (savedTheme === "light" || savedTheme === "dark") {
         document.documentElement.dataset.theme = savedTheme;
       }
@@ -24,7 +24,7 @@
   <script src="login.js" defer></script>
 </head>
 <body>
-  <div class="login-gate" id="login-gate" role="dialog" aria-modal="true" aria-labelledby="login-title">
+  <div class="login-gate" id="login-gate" data-theme="light" role="dialog" aria-modal="true" aria-labelledby="login-title">
     <div class="login-card">
       <div class="login-brand"><img src="zeiss-logo.png" alt="蔡司 ZEISS"></div>
       <div class="login-kicker">FY27 · SHANGHAI EXHIBITION</div>
