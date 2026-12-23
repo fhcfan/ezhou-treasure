@@ -27,7 +27,7 @@
   const prizeCards = Array.from(document.querySelectorAll(".prize[data-prize-count]"));
   const soundStatus = document.querySelector("#sound-status");
   const celebration = document.querySelector("#celebration");
-  const themeStorageKey = "ezhou-treasure-theme-v1";
+  const themeStorageKey = "ezhou-treasure-theme-v2";
   const masterGainValue = 0.9;
   const sfxGainValue = 0.34;
   const winGainValue = 0.86;
@@ -64,7 +64,7 @@
     }
   }
 
-  applyTheme(document.documentElement.dataset.theme || "dark");
+  applyTheme(document.documentElement.dataset.theme || "light");
   themeOptions.forEach(option => {
     option.addEventListener("click", () => {
       const nextTheme = option.dataset.themeOption === "light" ? "light" : "dark";
